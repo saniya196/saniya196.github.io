@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saniya — Full-Stack Developer</title>
+<meta name="description" content="Saniya — Full-stack developer building civic-tech systems. B.Tech IT, Vasavi College of Engineering.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- status console -->
+<div class="console-bar">
+  <span class="console-dot"></span>
+  <span class="console-text">SYSTEM ONLINE</span>
+  <span class="console-sep">/</span>
+  <span class="console-text">UPTIME <span id="uptime">00:00:00</span></span>
+  <span class="console-sep">/</span>
+  <span class="console-text">LOC: HYDERABAD, IN</span>
+</div>
+
+<nav class="nav">
+  <div class="nav-mark">S.</div>
+  <div class="nav-links">
+    <a href="#log">log</a>
+    <a href="#projects">projects</a>
+    <a href="#oss">open-source</a>
+    <a href="#signals">signals</a>
+    <a href="#contact">contact</a>
+  </div>
+</nav>
+
+<!-- hero -->
+<header class="hero">
+  <div class="hero-inner">
+    <p class="hero-eyebrow">// boot sequence initiated</p>
+    <h1 class="hero-title">
+      <span class="type-line" id="typeLine"></span><span class="cursor">_</span>
+    </h1>
+    <p class="hero-sub">Full-stack developer building systems that measure, schedule, and account for things that matter — air, land, and time.</p>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-value">9.0</span>
+        <span class="stat-label">CGPA</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">03</span>
+        <span class="stat-label">production systems</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">05+</span>
+        <span class="stat-label">OSS repos shipped to</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">2028</span>
+        <span class="stat-label">graduating batch</span>
+      </div>
+    </div>
+
+    <div class="hero-actions">
+      <a href="#projects" class="btn btn-primary">view systems ↓</a>
+      <a href="mailto:saniyaasreen196@gmail.com" class="btn btn-ghost">get in touch</a>
+    </div>
+  </div>
+</header>
+
+<!-- about / log -->
+<section class="section" id="log">
+  <div class="section-head">
+    <span class="section-tag">01</span>
+    <h2>log entry — who's running this</h2>
+  </div>
+  <div class="log-content">
+    <p>
+      Second-year B.Tech Information Technology student at Vasavi College of Engineering (Osmania University),
+      Batch 2024–2028. I build full-stack systems where the interesting problem isn't the UI — it's the pipeline
+      underneath: rate-limited APIs, audit trails, anomaly detection, fraud-resistant schemas.
+    </p>
+    <p>
+      Outside coursework, I compete — first place at CBIT's Ideathon 2.0 for a rural menstrual-health monitoring
+      concept, active participant in SIH and Innovate IEEE — and contribute to the AI vertical of my college's
+      Robotics Club. I'm currently deep in GSSoC, fixing real backend bugs in production open-source repos, and
+      running a structured DSA track (Striver's SDE Sheet) alongside placement prep for Visa, ServiceNow, Oracle,
+      Cisco, and S&P Global.
+    </p>
+  </div>
+  <div class="log-tags">
+    <span class="tag">React</span>
+    <span class="tag">Node.js</span>
+    <span class="tag">Spring Boot</span>
+    <span class="tag">MongoDB</span>
+    <span class="tag">MySQL</span>
+    <span class="tag">Java</span>
+    <span class="tag">DSA</span>
+    <span class="tag">System Design</span>
+  </div>
+</section>
+
+<!-- projects as system logs -->
+<section class="section" id="projects">
+  <div class="section-head">
+    <span class="section-tag">02</span>
+    <h2>deployed systems</h2>
+  </div>
+
+  <div class="sys-log">
+    <div class="sys-id">SYS-001</div>
+    <div class="sys-body">
+      <div class="sys-top">
+        <h3>BreathTruth</h3>
+        <span class="status status-live">● LIVE</span>
+      </div>
+      <p class="sys-desc">
+        Civic-tech air quality platform. Aggregates live AQI via the WAQI API with nearest-station geo fallback,
+        computes a Community Confidence Score, flags sensor anomalies, and pushes alerts by email. Full CSV/PDF
+        export for citizen reporting.
+      </p>
+      <ul class="sys-specs">
+        <li>MERN stack — deployed on Vercel (frontend) + Render (backend) + MongoDB Atlas</li>
+        <li>JWT auth with 3-role RBAC</li>
+        <li>Nominatim geocoding with throttling + exponential backoff</li>
+        <li>Anomaly flagging, Nodemailer alerts, PDFKit reports, streamed CSV export</li>
+      </ul>
+      <div class="sys-links">
+        <a href="https://breath-truth-frontend.vercel.app/" class="sys-link">live demo →</a>
+        <a href="https://github.com/saniya196/BreathTruth-" class="sys-link">source →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sys-log">
+    <div class="sys-id">SYS-002</div>
+    <div class="sys-body">
+      <div class="sys-top">
+        <h3>StubbleSched</h3>
+        <span class="status status-live">● LIVE</span>
+      </div>
+      <p class="sys-desc">
+        Scheduling optimizer for agricultural stubble burning windows. Backend runs Greedy, DP, and Backtracking
+        solvers to minimize conflict; frontend renders a Gantt-style timeline for visual planning.
+      </p>
+      <ul class="sys-specs">
+        <li>Spring Boot backend, React + Chart.js frontend</li>
+        <li>Dockerized with Docker Compose</li>
+        <li>Deployed on Vercel</li>
+      </ul>
+      <div class="sys-links">
+        <a href="https://crop-stubble-burning-scheduler.vercel.app" class="sys-link">live demo →</a>
+        <a href="https://github.com/saniya196/crop-stubble-burning-scheduler" class="sys-link">source →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sys-log">
+    <div class="sys-id">SYS-003</div>
+    <div class="sys-body">
+      <div class="sys-top">
+        <h3>Green-Ledger</h3>
+        <span class="status status-dev">● BUILT</span>
+      </div>
+      <p class="sys-desc">
+        Transparent subsidy management system for rural afforestation programs. Nine-table normalized schema
+        with audit triggers, built to resist fraud and give role-based visibility into fund disbursement.
+      </p>
+      <ul class="sys-specs">
+        <li>Java Swing desktop application, MySQL backend</li>
+        <li>Audit triggers + fraud detection logic</li>
+        <li>Role-based access control</li>
+      </ul>
+      <div class="sys-links">
+        <a href="https://github.com/saniya196/Green-Ledger-Subsidy-Management-System-For-Rural-Afforestation" class="sys-link">source →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- open source contributions -->
+<section class="section" id="oss">
+  <div class="section-head">
+    <span class="section-tag">03</span>
+    <h2>open-source commit history</h2>
+    <p class="section-note">GSSoC 2026 — fixing bugs in production repos, not toy issues.</p>
+  </div>
+
+  <div class="commit-list">
+    <div class="commit-row">
+      <span class="commit-hash">e45a858</span>
+      <span class="commit-repo">Eventra</span>
+      <span class="commit-msg">fixed ProjectsPage crash caused by undefined export (ReferenceError)</span>
+    </div>
+    <div class="commit-row">
+      <span class="commit-hash">f52054e</span>
+      <span class="commit-repo">Eventra</span>
+      <span class="commit-msg">removed invalid useBookmarks dependency from useEffect</span>
+    </div>
+    <div class="commit-row">
+      <span class="commit-hash">73128c0</span>
+      <span class="commit-repo">Eventra</span>
+      <span class="commit-msg">added Telugu i18n translations to Login page</span>
+    </div>
+    <div class="commit-row">
+      <span class="commit-hash">e9bca26</span>
+      <span class="commit-repo">Eventra</span>
+      <span class="commit-msg">fixed FAQ search bar placeholder text across all locales</span>
+    </div>
+    <div class="commit-row">
+      <span class="commit-hash">2e82676</span>
+      <span class="commit-repo">InternHack</span>
+      <span class="commit-msg">removed unused font preload directive for fonts.gstatic.com</span>
+    </div>
+    <div class="commit-row">
+      <span class="commit-hash">5a76eb6</span>
+      <span class="commit-repo">DailyForge</span>
+      <span class="commit-msg">removed duplicate password field, added confirm-password validation</span>
+    </div>
+    <div class="commit-row">
+      <span class="commit-hash">21f3bb4</span>
+      <span class="commit-repo">Travel-Plans</span>
+      <span class="commit-msg">fixed OTP email not received + resend failure during registration</span>
+    </div>
+  </div>
+  <a href="https://github.com/saniya196" class="btn btn-ghost btn-small">full commit history on GitHub →</a>
+</section>
+
+<!-- signals / achievements -->
+<section class="section" id="signals">
+  <div class="section-head">
+    <span class="section-tag">04</span>
+    <h2>signals</h2>
+  </div>
+  <div class="signal-grid">
+    <div class="signal-card">
+      <span class="signal-value">1st</span>
+      <span class="signal-label">Ideathon 2.0, CBIT — SAKHI PATCH, rural menstrual-health monitoring</span>
+    </div>
+    <div class="signal-card">
+      <span class="signal-value">IIT-R</span>
+      <span class="signal-label">NPTEL Winter Internship, IIT Ropar — MERN stack, Dec 2025–Jan 2026</span>
+    </div>
+    <div class="signal-card">
+      <span class="signal-value">SIH</span>
+      <span class="signal-label">Smart India Hackathon participant</span>
+    </div>
+    <div class="signal-card">
+      <span class="signal-value">IEEE</span>
+      <span class="signal-label">Innovate IEEE hackathon participant</span>
+    </div>
+  </div>
+</section>
+
+<!-- contact -->
+<footer class="footer" id="contact">
+  <div class="footer-inner">
+    <h2>run a query</h2>
+    <p>Open to internship roles, collaboration on civic-tech, or a conversation about DSA patterns.</p>
+    <div class="footer-links">
+      <a href="mailto:saniyaasreen196@gmail.com">email</a>
+      <a href="https://github.com/saniya196">github</a>
+      <a href="https://www.linkedin.com/in/saniya-asreen-652095324">linkedin</a>
+      <a href="resume.pdf" download>resume ↓</a>
+    </div>
+    <p class="footer-meta">// end of file — last deployed <span id="lastDeploy"></span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
